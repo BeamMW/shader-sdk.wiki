@@ -1,7 +1,7 @@
 [Home](Home)<br>
 
 **API**
-* [BVM](https://github.com/BeamMW/beam/wiki/BVM-functions-for-shaders)
+* [BVM](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders)
    * [Common functions](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#common-functions-for-both-contract-and-app-shaders)
        * [General](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#general)
        * [Raw memory utility functions](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#raw-memory-utility-functions)
