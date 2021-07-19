@@ -1,6 +1,7 @@
 [Home](Home)<br>
 
 **API**
+* [Types and structures]https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#types-and-structs
 * [BVM](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders)
    * [Common functions](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#common-functions-for-both-contract-and-app-shaders)
        * [General](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#general)
