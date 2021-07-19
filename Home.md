@@ -1,5 +1,3 @@
-Welcome to the Beam Shader SDK wiki!
-
 # Beam Confidential DeFi Platform (In progress...)
 
 [Getting Started](https://github.com/BeamMW/beam/wiki/BeamX-Getting-Started)
