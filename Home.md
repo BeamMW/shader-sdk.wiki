@@ -1,7 +1,5 @@
 # Beam Confidential DeFi Platform (In progress...)
 
-[Getting Started](https://github.com/BeamMW/beam/wiki/BeamX-Getting-Started)
-
 [Overview](https://github.com/BeamMW/shader-sdk/wiki/Beam-Confidential-DeFi-Platform)
 
 [Introducing Beam Shaders](https://github.com/BeamMW/shader-sdk/wiki/Beam-Smart-Contracts)
