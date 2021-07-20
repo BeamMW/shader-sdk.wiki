@@ -1,5 +1,5 @@
 
-Beam Shader Examples can be found in the following directory: https://github.com/BeamMW/beam/tree/beamX/bvm/Shaders
+Beam Shader Examples can be found in the following directory: https://github.com/BeamMW/beam/tree/master/bvm/Shaders
 
 Download or checkout this folder and follow the steps below
 
