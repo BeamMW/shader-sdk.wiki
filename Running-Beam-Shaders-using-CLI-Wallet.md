@@ -18,12 +18,12 @@ Just like all other operations, deploying a Contract also
 
 Example: 
 ```
-beam-wallet-testnet.exe shader --shader_app_file mydapp\app.wasm --shader_args="role=manager,action=create" --shader_contract_file mydapp\contract.wasm -n 127.0.0.1:8501
+beam-wallet-testnet.exe shader --shader_app_file=mydapp\app.wasm --shader_args="role=manager,action=create" --shader_contract_file=mydapp\contract.wasm -n 127.0.0.1:8501
 ```
 
 ## List APP Shader API
 
 You can see all commands supported by the App Shader by running it without any parameters 
 ```
-beam-wallet-testnet.exe shader --shader_app_file mydapp\app.wasm -n 127.0.0.1:8501
+beam-wallet-testnet.exe shader --shader_app_file=mydapp\app.wasm  --shader_contract_file=mydapp\contract.wasm -n 127.0.0.1:8501
 ```
