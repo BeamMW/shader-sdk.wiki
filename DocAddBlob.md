@@ -1,7 +1,7 @@
 # Env::DocAddBlob
 
 ```C++
-void DocAddBlob(const char* szID , const void* pBlob , uint32_t nBlob);
+void DocAddBlob(const char* szID, const void* pBlob, uint32_t nBlob);
 ```
 Emits JSON blob field with name `szID`, the blob is binary data, the field is hex-encoded string
 
