@@ -1,7 +1,7 @@
 # Env::DocGetNum32
 
 ```C++
-uint8_t DocGetNum32(const char* szID , uint32_t* pOut);
+uint8_t DocGetNum32(const char* szID, uint32_t* pOut);
 ```
 Reads application shader input int32 argument with name `szID`
 
