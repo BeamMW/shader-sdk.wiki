@@ -1,7 +1,7 @@
 # Env::DocAddNum64
 
 ```C++
-void DocAddNum64(const char* szID , uint64_t val);
+void DocAddNum64(const char* szID, uint64_t val);
 ```
 Emits 64-bit integer JSON field with name `szID` and value `val`
 
