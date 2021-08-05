@@ -12,7 +12,7 @@ Reads application shader input binary hex argument with name `szID`
 
 ## Return value
 * 0 if failed
-* size of blob ion bytes otherwise
+* size of blob in bytes otherwise
 
 ## Notes
 * if blob length is bigger than the requested size `nLen` - return the blob size
