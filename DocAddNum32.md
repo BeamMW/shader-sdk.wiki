@@ -1,7 +1,7 @@
 # Env::DocAddNum32
 
 ```C++
-void DocAddNum32(const char* szID , uint32_t val);
+void DocAddNum32(const char* szID, uint32_t val);
 ```
 Emits 32-bit integer JSON field with name `szID` and value `val`
 
