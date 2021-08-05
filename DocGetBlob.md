@@ -1,7 +1,7 @@
 # Env::DocGetBlob
 
 ```C++
-uint32_t DocGetBlob(const char* szID , void* pOut , uint32_t nLen);
+uint32_t DocGetBlob(const char* szID, void* pOut, uint32_t nLen);
 ```
 Reads application shader input binary hex argument with name `szID`
 
