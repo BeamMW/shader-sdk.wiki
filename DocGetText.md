@@ -1,7 +1,7 @@
 # Env::DocGetText
 
 ```C++
-uint32_t DocGetText(const char* szID , char* szRes , uint32_t nLen);
+uint32_t DocGetText(const char* szID, char* szRes, uint32_t nLen);
 ```
 Reads application shader input text argument with name `szID`
 
@@ -14,7 +14,7 @@ Reads application shader input text argument with name `szID`
 * the size of the result in bytes
 
 ## Notes
-* the function copies only min(nLen,<result size +1 >) bytes
+* the function copies only `min(nLen, <result_size + 1>)` bytes
 * the result is always 0-terminated
 
 ## Example 
