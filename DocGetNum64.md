@@ -1,7 +1,7 @@
 # Env::DocGetNum64
 
 ```C++
-uint8_t DocGetNum64(const char* szID , uint64_t* pOut);
+uint8_t DocGetNum64(const char* szID, uint64_t* pOut);
 ```
 Reads application shader input int64 argument with name `szID`
 
