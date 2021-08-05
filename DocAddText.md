@@ -1,7 +1,7 @@
 # Env::DocAddText
 
 ```C++
-void DocAddText(const char* szID , const char* val);
+void DocAddText(const char* szID, const char* val);
 ```
 Emits text JSON field with name `szID` and value `val`
 
