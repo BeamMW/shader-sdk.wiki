@@ -3,7 +3,7 @@
 ```C++
 void AddSig(const PubKey& pubKey);
 ```
-Adds the specified public key to the list of signatures mandatory for the current transaction kernel
+Adds the specified public key to the list of signatures mandatory for the current transaction kernel. `Halt` if the specified key is not valid 
 
 ## Parameters
 * `pubKey `  : public key
@@ -12,6 +12,6 @@ Adds the specified public key to the list of signatures mandatory for the curren
 * none
 
 ## Notes
-* none
+* Zero key (a.k.a. point at infinity) is NOT a valid key
 
 ## Example 
