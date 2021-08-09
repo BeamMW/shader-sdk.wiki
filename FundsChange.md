@@ -13,3 +13,15 @@ Denotes the amount and the asset type that is supposed to be locked or released 
 * `m_Consume`
    * non-zero if this amount is supposed to be spent by the user (i.e. locked by the contract)
    * `0` if this amount is supposed to be received by the user (i.e. released by the contract)
+
+## Example
+```C++
+FundsChange fc;
+fc.m_Amount = 5;
+fc.m_Aid = 0;
+fc.m_Consume = 1;
+
+// Generate kernel for locking 5 beams by the contract with contract id cid
+// Note: s_iMethod and cid are defined before
+Env::GenerateKernel(&cid, s_iMethod, nullptr, 0, &fc, 1, nullptr, 0, "deposit to contract", 0);
+```
