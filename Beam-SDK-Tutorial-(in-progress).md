@@ -3,12 +3,13 @@
 * git
 * cmake >= 3.13
 * python >= 3.4
+* ninja
 
 # Preparation
 
 1. clone shader-sdk repository:
 ```console
-git clone git@github.com:BeamMW/shader-sdk.git
+git clone https://github.com/BeamMW/shader-sdk.git
 ```
 
 2. init shader-sdk with init command:
