@@ -19,7 +19,7 @@ python shader-sdk/scripts/manager.py init
 
 3. create new contract with create_project command:
 ```console
-python shader-sdk/scripts/manager.py create_project HelloWorld 
+python shader-sdk/scripts/manager.py create_project HelloWorld --newdir
 ```
 
 4. jump into your new contract's directory:
