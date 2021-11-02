@@ -10,17 +10,25 @@
 1. clone shader-sdk repository:
 ```console
 git clone https://github.com/BeamMW/shader-sdk.git
+cd shader-sdk
+git submodule update --init
 ```
 
-2. init shader-sdk with init command:
+2. init shader-sdk with `init` command:
 ```console
-python shader-sdk/scripts/manager.py init 
+./shade init 
 ```
 
-3. create new contract with create_project command:
+3. go to the directory you want to generate a new project 
+```console
+./shade <project-root>
+```
+
+3. create new contract with `create_project` command:
 ```console
 python shader-sdk/scripts/manager.py create_project HelloWorld --newdir
 ```
+> you can omit `--newdir` flag, in this case the project will be generated right into your `ProjectRoot` directory
 
 4. jump into your new contract's directory:
 ```console
@@ -29,10 +37,11 @@ cd HelloWorld
 
 # Development
 
-1. open contract.h with your favorite text editor or IDE:
+1. open contract.h with your favourite text editor or IDE:
 ```console
 nvim shaders/contract.h
 ```
+> On Windows you can simply call context menu on your project folder and choose `Open with Visual Studio`. Project folder has generated `CMakeSettings.json` file and it allows to compile contract and app shaders right from Visual Studio using `wasm32-Release` configuration.
 
 2. add structure with params for contract's Method_2:
 ```
