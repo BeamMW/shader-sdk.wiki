@@ -10,16 +10,16 @@
 1. clone shader-sdk repository:
 ```console
 git clone https://github.com/BeamMW/shader-sdk.git
-cd shader-sdk
-git submodule update --init
 ```
 
 2. init shader-sdk with `init` command:
 ```console
+cd shader-sdk
 ./shade init 
 ```
 > On Windows 
 >```console
+>cd shader-sdk
 >shade init
 >```
 
