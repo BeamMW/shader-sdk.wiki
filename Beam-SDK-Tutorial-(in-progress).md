@@ -18,10 +18,14 @@ git submodule update --init
 ```console
 ./shade init 
 ```
+> On Windows 
+>```console
+>shade init
+>```
 
 3. go to the directory you want to generate a new project 
 ```console
-./shade <project-root>
+cd <project-root>
 ```
 
 3. create new contract with `create_project` command:
