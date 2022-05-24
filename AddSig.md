@@ -3,7 +3,7 @@
 ```C++
 void AddSig(const PubKey& pubKey);
 ```
-Adds the specified public key to the list of signatures mandatory for the current transaction kernel. `Halt` if the specified key is not valid 
+Adds the specified public key to the list of signatures mandatory for the current transaction kernel. Halts BVM execution and failes transaction if the specified key is not valid or the kernel is not signed with the private key fo the given public key.
 
 ## Parameters
 * `pubKey `  : public key
