@@ -20,7 +20,8 @@ void GenerateKernelAdvanced(const ContractID* pCid,
                             uint32_t iSlotNonce,
                             Secp_scalar_data* pChallenges);
 ```
-Generates kernel for which makes node to call method `iMethod` of contract with `pCid`
+Generates kernel for which makes node to call method `iMethod` of contract with `pCid`.
+In contrast to `GenerateKernel` provides more control of the exact kernel being-generated. Essential to create multi-signed transactions.
 
 ## Parameters
 * `pCid` : pointer to contract ID
@@ -33,14 +34,14 @@ Generates kernel for which makes node to call method `iMethod` of contract with 
 * `nSig` : number of elements in the above array
 * `szComment` : Transaction comment (0-terminated character string)
 * `nCharge` : estimate of the BVM charge (in charge uints) that the transaction execution is supposed to consume
-* `hMin` :
-* `hMax` : 
-* `ptFullBlind` : 
-* `ptFullNonce` :
-* `skForeignSig` : 
-* `iSlotBlind` : 
-* `iSlotNonce` :
-* `pChallenges` :
+* `hMin` : minimal kernel height
+* `hMax` :  maximal kernel height
+* `ptFullBlind` : total kernel blinding factor (together with [FundsChange] forms the kernel commitment)
+* `ptFullNonce` : total kernel nonce used for its (multi)signature
+* `skForeignSig` : foreign part of the kernel (multi)signature
+* `iSlotBlind` : slot number used to store internal kernel blinding factor
+* `iSlotNonce` : slot number used to store internal nonce used for its signature
+* `pChallenges` : (out) - array of challenges for the kernel signature
 
 ## Return value
 * none
