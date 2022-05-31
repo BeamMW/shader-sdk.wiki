@@ -30,6 +30,7 @@
 * [get_HdrInfo](get_HdrInfo)
 * [get_HdrFull](get_HdrFull)
 * [get_RulesCfg](get_RulesCfg)
+* [Write](Write)
 
 ## Raw memory utility functions
 
@@ -55,6 +56,7 @@
 * [HashWrite](HashWrite)
 * [HashGetValue](HashGetValue)
 * [HashFree](HashFree)
+* [HashClone](HashClone)
 * [VerifyBeamHashIII](VerifyBeamHashIII)
 
 ## secp256k1 (elliptic curve cryptography) functions:
@@ -83,8 +85,10 @@
 
 ## General
 * [LoadVar](LoadVar) 
+* [LoadVarEx](LoadVarEx)
 * [SaveVar](SaveVar)
 * [EmitLog](EmitLog)
+* [UpdateShader](UpdateShader)
 
 ## Cross-contract
 * [CallFar](CallFar)
@@ -127,12 +131,28 @@
 * [DocAddArray](DocAddArray)
 * [DocCloseArray](DocCloseArray)
 * [DocAddBlob](DocAddBlob)
+# Application parameters
 * [DocGetText](DocGetText)
 * [DocGetNum32](DocGetNum32)
 * [DocGetNum64](DocGetNum64)
 * [DocGetBlob](DocGetBlob)
 ## Transaction management
+* [SelectContext](SelectContext)
 * [GenerateKernel](GenerateKernel)
+* [GenerateKernelAdvanced](GenerateKernelAdvanced)
+* [GenerateRandom](GenerateRandom)
+## Nonce management
+* [SlotInit](SlotInit)
+* [get_SlotImage](get_SlotImage)
+* [get_SlotImageEx](get_SlotImageEx)
+* [get_BlindSk](get_BlindSk)
+* [get_Pk](get_Pk)
+* [get_PkEx](get_PkEx)
+## Communication
+* [Comm_Listen](Comm_Listen)
+* [Comm_Send](Comm_Send)
+* [Comm_Read](Comm_Read)
+* [Comm_WaitMsg](Comm_WaitMsg)
 
 # C++ API
 ```C++
