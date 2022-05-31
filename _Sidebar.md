@@ -24,4 +24,8 @@
        * [Log management](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#log-management)
        * [Key management](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#key-management)
        * [Application JSON response](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#application-json-response)
+       * [Application parameters](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#application-parameters)
        * [Transaction management](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#transaction-management)
+       * [Nonce management](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#nonce-management)
+       * [Communication](https://github.com/BeamMW/shader-sdk/wiki/BVM-functions-for-shaders#communication)
+
