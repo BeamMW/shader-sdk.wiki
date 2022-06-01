@@ -41,7 +41,7 @@ In contrast to `GenerateKernel` provides more control of the exact kernel being-
 * `skForeignSig` : foreign part of the kernel (multi)signature
 * `iSlotBlind` : slot number used to store internal kernel blinding factor
 * `iSlotNonce` : slot number used to store internal nonce used for its signature
-* `pChallenges` : (out) - array of challenges for the kernel signature
+* `pChallenges` : (out) - array of challenges for the kernel signature, size of this array equals to `nSig`
 
 ## Return value
 * none
