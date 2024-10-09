@@ -1,4 +1,4 @@
-# Beam Confidential DeFi Platform (In progress...)
+# Beam Confidential DeFi Platform
 
 [Overview](https://github.com/BeamMW/shader-sdk/wiki/Beam-Confidential-DeFi-Platform)
 
